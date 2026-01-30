@@ -1,0 +1,12 @@
+{
+  "name": "krishguru",
+  "version": "1.0.0",
+  "description": "KrishGuru is a dual-mode AI education system that delivers both classroom teaching and personal tutoring experiences, aligned with NEP/NCERT for Classes 1–12 (focus on 4–10). It uses AI for curriculum-aware explanations, vision-based question analysis, and lifelike TTS.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

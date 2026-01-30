@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root{
+  --bg: radial-gradient(1250px circle at 15% 20%, #0f172a, #020617 35%);
+}
+
+body{
+  @apply text-white min-h-screen;
+  background: var(--bg);
+}
+
+.glass{
+  @apply bg-white/10 backdrop-blur-md shadow-[0_8px_32px_0_rgba(31,38,135,0.37)] border border-white/10 rounded-xl;
+}
+
+@font-face {
+  font-family: "KrishnaBasuri";
+  src: url("/fonts/KrishnaBasuri.woff2") format("woff2"),
+       url("/fonts/KrishnaBasuri.ttf") format("truetype");
+  font-display: swap;
+}
+
+.krishna-basuri {
+  font-family: "KrishnaBasuri", "Poppins", "DM Serif Display", serif;
+  letter-spacing: 0.4px;
+  text-shadow:
+    0 0 8px rgba(59, 130, 246, 0.4),
+    0 0 16px rgba(147, 51, 234, 0.3);
+}
+
+
+.markdown-container {
+  @apply overflow-hidden;
+}
+
+.markdown-container h1, .markdown-container h2, .markdown-container h3 {
+  @apply font-black tracking-tight text-white mb-4 mt-8;
+}
+
+.markdown-container p {
+  @apply mb-4 last:mb-0 leading-relaxed;
+}
+
+.markdown-container ul, .markdown-container ol {
+  @apply mb-6 space-y-2;
+}
+
+.markdown-container strong {
+  @apply text-cyan-400 font-extrabold;
+}
+
+.markdown-container a {
+  @apply text-blue-400 underline decoration-blue-400/30 hover:decoration-blue-400 transition-all;
+}
+
+.markdown-container hr {
+  @apply border-white/10 my-8;
+}
+
+.custom-audio::-webkit-media-controls-panel {
+  @apply bg-[#1a1d24] border border-white/10;
+}
+
+.custom-audio::-webkit-media-controls-current-time-display,
+.custom-audio::-webkit-media-controls-time-remaining-display {
+  @apply text-white;
+}
